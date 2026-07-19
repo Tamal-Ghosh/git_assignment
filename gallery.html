@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - ISD Assignment</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            max-width: 800px;
+            margin: 30px auto;
+        }
+        .gallery-item {
+            background: #ffffff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        .gallery-item h3 {
+            color: #35424a;
+            margin-bottom: 8px;
+        }
+        .gallery-item p {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gallery Page</h1>
+        <p>Image gallery for ISD Assignment</p>
+    </header>
+    <div class="gallery">
+        <div class="gallery-item">
+            <h3>Project 1</h3>
+            <p>HTML Basics</p>
+        </div>
+        <div class="gallery-item">
+            <h3>Project 2</h3>
+            <p>CSS Styling</p>
+        </div>
+        <div class="gallery-item">
+            <h3>Project 3</h3>
+            <p>JavaScript</p>
+        </div>
+        <div class="gallery-item">
+            <h3>Project 4</h3>
+            <p>Git & GitHub</p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Tamal Ghosh</p>
+    </footer>
+</body>
+</html>
